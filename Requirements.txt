@@ -1,1 +1,6 @@
-streamlit\nlangchain\nlangchain-groq\nlangchain-core\nlanggraph\npydantic\n
+streamlit
+langchain
+langchain-groq
+langchain-core
+langgraph
+pydantic
